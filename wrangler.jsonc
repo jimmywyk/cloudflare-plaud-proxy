@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "cloudflare-plaud-proxy",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-02-14",
+  "observability": {
+    "enabled": true
+  },
+  "vars": {
+    "PLAUD_BASE_URL": "https://platform-us.plaud.ai/developer/api"
+  }
+}
